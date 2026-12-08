@@ -63,7 +63,7 @@ The application contains three main sections:
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/HAMITHRA-B/SWYNEX-Final-AI-Application
 ```
 
 ### Step 2: Open the project folder
@@ -104,7 +104,11 @@ python -m streamlit run app.py
 
 ## 9. Demo
 
-Live application: Add your Streamlit Cloud deployment URL after deployment.
+Live Application:
+https://hamithra-b-swynex-final-ai-application-app-9a2w1a.streamlit.app/
+
+GitHub Repository:
+https://github.com/HAMITHRA-B/SWYNEX-Final-AI-Application
 
 ## 10. Limitations
 
